@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "giveup-utils"
+version = "0.1.0"
+description = "A small Python utility library with string and math helpers."
+authors = [
+    {name = "Your Name", email = "your@email.com"}
+]
+readme = "README.md"
+requires-python = ">=3.7"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
